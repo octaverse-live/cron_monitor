@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_cron_monitor_root" name="Scheduled Actions Monitor" sequence="95" groups="base.group_system"
+              web_icon="octaverse_cron_monitor,static/description/icon.png"/>
+    <menuitem id="menu_cron_health" name="Health" parent="menu_cron_monitor_root" action="action_cron_health" sequence="1"/>
+    <menuitem id="menu_cron_alerts" name="Alerts" parent="menu_cron_monitor_root" action="action_cron_monitor_alert" sequence="2"/>
+    <menuitem id="menu_cron_runs" name="Run Log" parent="menu_cron_monitor_root" action="action_cron_monitor_run" sequence="3"/>
+    <menuitem id="menu_cron_settings" name="Settings" parent="menu_cron_monitor_root" action="action_cron_monitor_settings" sequence="9"/>
+</odoo>

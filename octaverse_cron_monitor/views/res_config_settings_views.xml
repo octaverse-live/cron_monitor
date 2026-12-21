@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_cron_monitor" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.cron.monitor</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Scheduled Action Monitor" string="Scheduled Action Monitor" name="octaverse_cron_monitor" groups="base.group_system">
+                    <block title="Scheduled Action Monitor" id="cron_monitor">
+                        <setting string="Who gets alerts" help="Alerts are posted on the alert, emailed to these users, and posted in the Discuss channel.">
+                            <div class="row mt-2"><label for="mon_user_ids" class="col-lg-5 o_light_label"/><field name="mon_user_ids" widget="many2many_tags" class="col-lg-7"/></div>
+                            <div class="row"><label for="mon_channel_id" class="col-lg-5 o_light_label"/><field name="mon_channel_id" class="col-lg-7"/></div>
+                            <div class="row"><label for="mon_remind_hours" class="col-lg-5 o_light_label"/><field name="mon_remind_hours" class="col-lg-3"/></div>
+                        </setting>
+                        <setting string="When to alert" help="Checked every 15 minutes.">
+                            <div class="row mt-2"><label for="mon_failures" class="col-lg-7 o_light_label"/><field name="mon_failures" class="col-lg-3"/></div>
+                            <div class="row"><label for="mon_late_minutes" class="col-lg-7 o_light_label"/><field name="mon_late_minutes" class="col-lg-3"/></div>
+                            <div class="row"><label for="mon_stuck_minutes" class="col-lg-7 o_light_label"/><field name="mon_stuck_minutes" class="col-lg-3"/></div>
+                            <div class="row"><label for="mon_keep_days" class="col-lg-7 o_light_label"/><field name="mon_keep_days" class="col-lg-3"/></div>
+                        </setting>
+                        <setting string="Watch the email queue" help="Alert on emails that failed to send, and on emails waiting too long.">
+                            <field name="mon_check_mail"/>
+                            <div invisible="not mon_check_mail">
+                                <div class="row mt-2"><label for="mon_mail_backlog_count" class="col-lg-7 o_light_label"/><field name="mon_mail_backlog_count" class="col-lg-3"/></div>
+                                <div class="row"><label for="mon_mail_backlog_minutes" class="col-lg-7 o_light_label"/><field name="mon_mail_backlog_minutes" class="col-lg-3"/></div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_cron_monitor_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'octaverse_cron_monitor'}</field>
+    </record>
+</odoo>
