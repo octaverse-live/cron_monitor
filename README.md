@@ -1,4 +1,4 @@
-<p align="center"><img src="cron_monitor/static/description/banner.png" alt="Odoo Scheduled Action Monitoring: Cron Alerts When a Job Fails, Runs Late or Is Switched Off in Odoo 20" width="100%"></p>
+<p align="center"><img src="octaverse_cron_monitor/static/description/banner.png" alt="Odoo Scheduled Action Monitoring: Cron Alerts When a Job Fails, Runs Late or Is Switched Off in Odoo 20" width="100%"></p>
 
 # Odoo Scheduled Action Monitoring: Cron Alerts When a Job Fails, Runs Late or Is Switched Off in Odoo 20
 
@@ -10,13 +10,13 @@ Octaverse Scheduled Action Monitor is a free, open-source module by [Octaverse](
 
 ## Screenshots
 
-<p align="center"><img src="cron_monitor/static/description/screenshots/02.jpg" alt="Odoo 20 Scheduled Action Monitor: Scheduled actions that need attention" width="100%"><br><em>Scheduled actions that need attention</em></p>
+<p align="center"><img src="octaverse_cron_monitor/static/description/screenshots/02.jpg" alt="Odoo 20 Scheduled Action Monitor: Scheduled actions that need attention" width="100%"><br><em>Scheduled actions that need attention</em></p>
 
-<p align="center"><img src="cron_monitor/static/description/screenshots/03.jpg" alt="Odoo 20 Scheduled Action Monitor: Alerts in a Discuss channel" width="100%"><br><em>Alerts in a Discuss channel</em></p>
+<p align="center"><img src="octaverse_cron_monitor/static/description/screenshots/03.jpg" alt="Odoo 20 Scheduled Action Monitor: Alerts in a Discuss channel" width="100%"><br><em>Alerts in a Discuss channel</em></p>
 
-<p align="center"><img src="cron_monitor/static/description/screenshots/06.jpg" alt="Odoo 20 Scheduled Action Monitor: A failed run with its traceback" width="100%"><br><em>A failed run with its traceback</em></p>
+<p align="center"><img src="octaverse_cron_monitor/static/description/screenshots/06.jpg" alt="Odoo 20 Scheduled Action Monitor: A failed run with its traceback" width="100%"><br><em>A failed run with its traceback</em></p>
 
-<p align="center"><img src="cron_monitor/static/description/screenshots/10.jpg" alt="Odoo 20 Scheduled Action Monitor: The alert resolved on its own" width="100%"><br><em>The alert resolved on its own</em></p>
+<p align="center"><img src="octaverse_cron_monitor/static/description/screenshots/10.jpg" alt="Odoo 20 Scheduled Action Monitor: The alert resolved on its own" width="100%"><br><em>The alert resolved on its own</em></p>
 
 ## Features
 
